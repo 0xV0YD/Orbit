@@ -1,0 +1,31 @@
+[
+  {
+    "name": "Interns",
+    "priority": 100,
+    "match": {
+      "labels": ["intern", "intern-pr"],
+      "authorRegex": "^intern-"
+    }
+  },
+  {
+    "name": "Backend",
+    "priority": 90,
+    "match": {
+      "labels": ["backend", "area/backend", "api"]
+    }
+  },
+  {
+    "name": "Urgent",
+    "priority": 80,
+    "match": {
+      "labels": ["priority:high", "urgent", "p0"]
+    }
+  },
+  {
+    "name": "Drafts",
+    "priority": 70,
+    "match": {
+      "draft": true
+    }
+  }
+]

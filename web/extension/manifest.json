@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "PR Folders MVP",
+  "version": "0.1.0",
+  "description": "Group GitHub pull requests into folder-like sections using a Go rule API.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://github.com/*/*/pulls*",
+    "http://localhost:8080/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://github.com/*/*/pulls*"],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
